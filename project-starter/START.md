@@ -52,7 +52,7 @@ git submodule add https://github.com/schware/AI-Native-Development-Rules.git .fr
 ### 2. 따를 버전 고르기
 
 ```powershell
-git -C .framework checkout v0.5.2
+git -C .framework checkout v0.5.3
 ```
 
 ### 3. 템플릿 파일 복사
@@ -72,7 +72,7 @@ git add -A
 ```
 
 ```powershell
-git commit -m "Start project from AI Native Development Rules v0.5.2"
+git commit -m "Start project from AI Native Development Rules v0.5.3"
 ```
 
 ### 6. 첫 결정 기록
