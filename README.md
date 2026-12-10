@@ -34,6 +34,17 @@ AI Agent과 작업하는 것이 제품을 찍어내는 것이 아닌 이후 작�
 
 새 프로젝트를 이 규칙으로 시작하려면 [`project-starter/START.md`](project-starter/START.md)를 따릅니다.
 
+## 일하는 방식: SunMoon
+
+규칙(AI ND)과 진행 방식(Sun, Moon), 일을 맡기는 실험(AI NR)을 하나의 흐름으로 본 지도는 [`docs/methodology/sunmoon.md`](docs/methodology/sunmoon.md)에 있습니다. 규칙이 아니라 작업 방식과 규칙 후보를 설명하는 문서입니다.
+
+```text
+AI ND     결정과 기록의 바닥 규칙            specification/
+ ├ Sun    관문 앞: 되돌리기 어려운 것을 먼저 확정  docs/methodology/version-sun.md
+ ├ Moon   관문 뒤: Issue 하나씩 나아간다        docs/methodology/version-moon.md
+ └ AI NR  일 하나를 카드 한 장으로 맡긴다 (실험)  aidev-nr-lab
+```
+
 ## 구성
 
 | 경로 | 내용 |
@@ -44,6 +55,7 @@ AI Agent과 작업하는 것이 제품을 찍어내는 것이 아닌 이후 작�
 | `specification/01~06, 08` | 아직 비어 있습니다. 필요해지면 작성합니다 |
 | [`project-starter/`](project-starter/) | 새 프로젝트를 시작할 때 복사하는 파일과 예시 |
 | [`docs/`](docs/) | 실제 프로젝트에 적용하며 모은 경험과 다음 버전 후보 |
+| [`docs/methodology/`](docs/methodology/) | 진행 방식 Sun, Moon과 이를 잇는 SunMoon (후보) |
 | [`docs/DECISION-LOG.md`](docs/DECISION-LOG.md) | Rules의 결정 이력. 새 형식으로 정리할 예정입니다 |
 
 이전 버전, 명세 이전의 프레임워크 문서, 초기 대화 기록은 `v0.5.2`부터 저장소에서 뺐습니다. 필요하면 `v0.5.1` 이하 tag의 `archive/`에서 볼 수 있습니다.

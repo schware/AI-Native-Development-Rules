@@ -3,6 +3,8 @@
 - 확정: 2026-11-14, Sun&Moon
 - 상태: 후보. 아직 프로젝트에서 끝까지 써 보지 않았다. Version Sun은 SOUE002, Version Moon은 DEVP001에서 써 본 뒤 `specification/` 승격을 검토한다(00.common §2.3).
 
+> 네 가지(AI ND, Sun, Moon, AI NR)를 하나의 흐름으로 본 지도와 규칙 후보는 [`sunmoon.md`](sunmoon.md)에 있다. Sun은 관문 앞, Moon은 관문 뒤로 이어진다.
+
 AI Agent와 함께 개발할 때의 진행 방식을 두 가지로 나눈다. 이 문서에는 두 방식에 공통인 원칙과 장치를 두고, 각 방식의 문서에는 그 방식에만 있는 것을 둔다.
 
 | 문서 | 내용 |
