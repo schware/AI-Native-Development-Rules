@@ -28,7 +28,10 @@ AI-Native-Development-Rules (규칙은 여기서만 고친다)
 | `current-state.md` | 이 프로젝트에서 지금 유효한 규칙. 줄마다 근거 결정 ID를 붙인다 | 00.common §4, §11.5, 04.decision §8.7 |
 | `CLAUDE.md` | AI Agent가 작업 전에 읽을 것과 지킬 것 | 00.common §12.2 |
 | `.github/pull_request_template.md` | 반영 전에 사람이 확인할 체크리스트 | 00.common §12.1, §8.5 |
+| `.github/ISSUE_TEMPLATE/work.md` | Issue 양식 (할 일, 끝났다는 기준, 하지 말 것) | 05.execution §3 |
+| `docs/plan.md`, `docs/journey.md` | 계획과 과정 기록의 빈 틀 | 00.common §4 |
 | `templates/decision.md` | 결정 기록의 빈 양식 | 04.decision §6 |
+| `templates/evidence.md`, `templates/assumption.md` | 근거 기록, 가정 기록의 빈 양식 | 03.evidence §4, 02.assumptions §4 |
 
 `templates/decision.md`를 `records/` 밖에 두는 이유는, `records/` 안의 파일은 이름이 기록 ID와 같아야 하기 때문이다(00.common §7.5).
 
@@ -62,9 +65,17 @@ git -C .framework checkout v0.8.0
 Copy-Item -Recurse -Force ".framework\project-starter\files\*" .
 ```
 
+Linux (bash):
+
+```bash
+cp -r .framework/project-starter/files/. .
+```
+
+`git` 명령은 PowerShell과 bash에서 같다. 다른 것은 이 복사 명령 하나다.
+
 ### 4. 빈칸 채우기
 
-`project.yaml`의 `<PROJECT_ID>`, `<PROJECT_NAME>`, `<PERSON_ID>`를 채운다. `templates/decision.md`의 `<PROJECT_ID>`도 같은 값으로 바꾼다. `git_ref`가 2단계에서 고른 버전과 같은지 확인한다.
+`project.yaml`의 `<PROJECT_ID>`, `<PROJECT_NAME>`, `<PERSON_ID>`를 채운다. `templates/`의 양식 세 개와 `docs/plan.md`, `docs/journey.md`의 `<PROJECT_ID>`도 같은 값으로 바꾼다. `git_ref`가 2단계에서 고른 버전과 같은지 확인한다.
 
 ### 5. 첫 commit
 
@@ -110,7 +121,7 @@ git submodule update --init
 
 ## 새 버전으로 옮길 때
 
-1. 두 버전의 차이를 확인한다. 예: `https://github.com/schware/AI-Native-Development-Rules/compare/v0.5.2...v0.6.0`
+1. 두 버전의 차이를 확인한다. 예: `https://github.com/schware/AI-Native-Development-Rules/compare/v0.5.3...v0.8.0`
 2. 옮길지 사람이 결정하고, 결정 기록으로 남긴다. 옮기지 않으면 여기서 끝난다.
 3. 새 버전을 가져온다.
 
@@ -119,10 +130,11 @@ git submodule update --init
    ```
 
    ```powershell
-   git -C .framework checkout v0.6.0
+   git -C .framework checkout v0.8.0
    ```
 
 4. `project.yaml`의 `git_ref`를 같은 버전으로 바꾼다.
+   - **v0.8.0으로 옮길 때:** 영역 번호가 바뀌었다(`07.decision` → `04.decision`). `area_specs.decision.path`를 `specification/04.decision/README.md`로 바꾼다. `records.decision`은 기존 폴더(`records/07.decision`)를 그대로 두어도 된다. 근거·가정 기록을 쓰기 시작하면 `area_specs`와 `records`에 `evidence`, `assumptions`를 더한다.
 5. 바뀐 규칙이 기존 기록과 `current-state.md`에 영향을 주는지 확인한다.
 6. commit한다. 2단계의 결정 ID를 `Record-Refs`로 적는다.
 

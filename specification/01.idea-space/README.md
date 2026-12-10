@@ -5,7 +5,7 @@
 - 근거: Learning 공간 운영(learn-DEVP001, aidev-soue002, TKIK001 Learning, LOGR002 `docs/decisions.md`, aidev-nr-lab), SunMoon §5.1·부록 D(`docs/methodology/sunmoon.md`), `docs/aind-entry-and-learning.md` 4절·8.5절, methodology README §5 "학습 공간"
 - 방향 (Sun&Moon, 2026-12-11)
   - `01.idea-space`를 **Learning 영역**으로 다시 정의한다.
-  - 수집할 때는 ID가 없고, 정리해서 기록으로 만들 때 ID가 생긴다 (03, 04와 같다).
+  - 수집할 때는 ID가 없고, 정리해서 기록으로 만들 때 ID가 생긴다 (02, 03과 같다).
   - Rules와 Learning은 같은 작업 폴더에 저장소 두 개를 나란히 두고, session 두 개로 관리한다 (A안).
 
 ---
@@ -23,7 +23,7 @@
 - **Learning:** 아이디어를 넓히고 정리해서, 프로젝트로 갈지 정하는 단계이자 공간이다.
   - 단계로는 SunMoon의 첫 단계다: Learning → Sun → 관문 → Moon → 출시 뒤.
   - 공간으로는 프로젝트 저장소 밖의 **Learning 저장소**다.
-- **Learning에 두는 것:** 아이디어, 공부한 자료, 날짜별 정리, 읽기만 하는 외부 원본, Learning에서 정한 것(공식 결정 아님), 아이디어 카드.
+- **Learning에 두는 것:** 아이디어, 공부한 자료, 날짜별 정리, 읽기만 하는 외부 원본, 아이디어 카드. Learning에서 정한 것은 카드 안에 "사람이 정한 것"으로 적는다 (공식 결정 아님).
 - **Learning에 두지 않는 것:** 공식 결정(→ 프로젝트의 07), 비밀값과 실제 환경 설정(→ 어디에도 두지 않는다, 00.common §6.8).
 
 ---
@@ -45,6 +45,7 @@
 | 옮기기 | Learning에서 프로젝트로 옮기는 것은 **사람**이 관문에서 한다 |
 | GitHub | Project 보드 하나에 두 저장소의 Issue를 함께 건다 |
 | 가리키기 | 공개 문서는 Learning을 저장소 이름으로만 가리킨다. 링크는 다른 사람에게 404가 된다 |
+| 설정 | Learning 저장소도 AI ND 프로젝트처럼 `project.yaml`을 두고, Rules를 `.framework` submodule로 연결한다. `project_id`가 아이디어 카드 ID의 앞부분(`learning_id`)이 된다. Learning session은 `.framework` 안의 Rules를 같은 공간에서 **읽기만** 한다 |
 
 ### 3.2 안에 두는 것
 
@@ -56,7 +57,6 @@ Learning 저장소 안의 폴더 이름은 정하지 않는다. 다음 내용을
 | 날짜별 정리 | `notes/YYYY-MM-DD.md` |
 | 공부한 자료 | `study/` |
 | 읽기만 하는 외부 원본 | `archive/` |
-| Learning에서 정한 것 | `decisions.md` ("공식 결정 아님" 표시) |
 | 아이디어 카드 | `records/01.idea-space/` |
 
 ---
@@ -84,7 +84,7 @@ Learning 저장소 안의 폴더 이름은 정하지 않는다. 다음 내용을
 
 ### 5.1 ID
 
-`<learning_id>-I<일련번호>`. `learning_id`는 Learning 저장소의 ID다. 00.common §7.1의 프로젝트 ID 형식을 따른다. 정리해서 카드로 만들 때 붙인다.
+`<learning_id>-I<일련번호>`. `learning_id`는 Learning 저장소 `project.yaml`의 `project_id`다(예: `LEARN001`). 00.common §7.1의 프로젝트 ID 형식을 따른다. 정리해서 카드로 만들 때 붙인다.
 
 ### 5.2 YAML 예시
 
@@ -172,9 +172,10 @@ issues: []
 
 ## 8. 관문으로 넘기기
 
-- 프로젝트로 가기로 한 카드의 "사람이 정한 것"만 프로젝트의 결정 기록(07)이 된다. "Agent 제안만"인 줄은 결정이 아니다. 필요하면 결정 후보로 하나씩 올린다.
-- 확인하지 않은 내용은 프로젝트의 가정(03), 확인한 결과는 근거(04)로 받는다.
-- 옮긴 뒤 Learning의 `decisions.md`에는 프로젝트 결정 ID만 남기고 "공식 결정은 여기"라고 가리킨다. 같은 결정이 두 곳에 남지 않게 한다 (00.common §4).
+- 프로젝트로 가기로 한 카드의 "사람이 정한 것"만 프로젝트의 결정 기록(04)이 된다. "Agent 제안만"인 줄은 결정이 아니다. 필요하면 결정 후보로 하나씩 올린다.
+- 확인하지 않은 내용은 프로젝트의 가정(02), 확인한 결과는 근거(03)로 받는다.
+- 옮긴 뒤 카드의 "사람이 정한 것" 줄마다 프로젝트 결정 ID를 붙이고 "공식 결정은 여기"라고 가리킨다. 같은 결정이 두 곳에서 따로 바뀌지 않게 한다 (00.common §4).
+- Learning의 결정은 **카드에만** 적는다. 따로 `decisions.md`를 두지 않는다. 목록이 필요하면 카드에서 만든 파생 목록으로 쓴다.
 - 옮기는 절차(대응표, 관계 검증, 날짜, 사람의 결정 단위 확인)는 SunMoon 부록 A-3 후보를 따른다.
 
 ---
@@ -206,9 +207,10 @@ issues: []
 
 검토 중인 항목은 따르지 않는다. 결정되면 본문으로 옮긴다.
 
-1. **`learning_id`:** Learning 저장소 하나에 ID 하나인가, 주제마다 나누는가.
+1. **`learning_id`:** 지금은 Learning 저장소 하나에 ID 하나다(`project.yaml`의 `project_id`). 주제마다 나눌 필요가 생기면 다시 본다.
 2. **진행 중 프로젝트 한도:** 몇 개로 할지, 넘으면 무엇을 하는지.
 3. **비밀값 범위:** 도메인, 포트, IP, 계정 이름까지 Learning에 적지 않을지.
 4. **기존 Learning 저장소:** learn-DEVP001, aidev-soue002 등을 새 Learning 저장소로 옮길지.
 5. **Learning이 끝나는 정식 조건.**
 6. **문서 머리말:** 모든 Learning 문서에 머리말을 둘지.
+7. **생각을 모으는 원본:** Learning 저장소(GitHub, private)와, 생각을 보관하고 공개하는 앱(TKIK001, 서버 폴더와 서버 안의 Git)의 관계. 앱이 원본인가, 원본을 읽고 보여 주는 도구인가.

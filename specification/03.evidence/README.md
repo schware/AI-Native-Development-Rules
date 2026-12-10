@@ -62,7 +62,7 @@ docs/evidence/                ──정리──→  records/03.evidence/
 
 - **위치:** `records/03.evidence/` (프로젝트 설정 `records`의 매핑을 따른다)
 - **ID:** `<project_id>-E<일련번호>` (00.common §7.2). 파일 이름은 ID와 같다 (00.common §7.5).
-- **ID를 붙이는 때:** 수집 문서를 정리해 기록으로 만들 때(`proposed`) 붙인다. 결정 기록(07)이 `proposed`부터 ID를 갖는 것과 같다 (Sun&Moon, 2026-12-11).
+- **ID를 붙이는 때:** 수집 문서를 정리해 기록으로 만들 때(`proposed`) 붙인다. 결정 기록(04)이 `proposed`부터 ID를 갖는 것과 같다 (Sun&Moon, 2026-12-11).
 - **언제 만드나:** 수집 문서 중 다음에 해당하는 것을 정리할 때 만든다.
   - 결정의 근거로 쓰인다
   - 완료를 판단하는 근거로 쓰인다 (Release, 관문)

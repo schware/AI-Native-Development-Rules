@@ -2,6 +2,15 @@
 
 AI Agent와 함께 개발할 때 **사람의 요청과 AI의 제안 그리고 사람의 결정 사이에 경계를 세우기 위한** 규칙을 만드는 공간입니다.
 
+## 처음이라면
+
+| 이런 분이라면 | 먼저 볼 문서 | 그다음 |
+|---|---|---|
+| 새 프로젝트를 시작하려는 분 | [`project-starter/START.md`](project-starter/START.md) | [`docs/methodology/sunmoon.md`](docs/methodology/sunmoon.md) "먼저 한 장으로" |
+| 이 방식으로 어떻게 일하는지 알고 싶은 분 | [`docs/methodology/sunmoon.md`](docs/methodology/sunmoon.md) "먼저 한 장으로" | [`version-sun.md`](docs/methodology/version-sun.md), [`version-moon.md`](docs/methodology/version-moon.md) |
+| 지금 규칙 원문을 찾는 분 | [`specification/README.md`](specification/README.md) | 필요한 영역 명세 (01~05) |
+| 이 규칙에 기여하려는 분 | [`docs/methodology/sunmoon.md`](docs/methodology/sunmoon.md) 부록 A (후보와 시험 방법) | [`docs/DECISION-LOG.md`](docs/DECISION-LOG.md), 정비 기록 [`docs/aind-review-2026-12.md`](docs/aind-review-2026-12.md) |
+
 ## 왜 만들었나
 
 AI Agent 과 함께 작업을 진행해야 하는 시대에 최소한의 규칙을 만들어야 하는 것에 대한 학습을 찾기 위한 작업이다. 

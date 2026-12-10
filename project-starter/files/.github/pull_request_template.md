@@ -17,6 +17,12 @@ Record-Refs:
 - [ ] `proposed` 상태의 결정이 5개 이하다
 - [ ] 결정이 `current-state.md`를 바꾸면 같은 Pull Request에서 함께 고쳤다
 
+## 근거·가정 기록을 만들거나 바꿨다면
+
+- [ ] 근거 기록(`records/03.evidence/`)에 원본 수집 문서(`sources`)가 있다
+- [ ] 실제로 실행하거나 확인한 것만 근거로 적었다
+- [ ] `confirmed`, `withdrawn`, 가정의 `accepted`(위험 수용)는 사람이 바꿨다
+
 ## 코드를 바꿨다면 (`.framework/docs/code-standards.md`)
 
 - [ ] 동작 log를 남겼고, 비밀값과 개인정보는 log에 없다
