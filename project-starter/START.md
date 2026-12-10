@@ -21,13 +21,14 @@ AI-Native-Development-Rules (규칙은 여기서만 고친다)
 |---|---|---|
 | `project.yaml` | 프로젝트 ID, 따르는 명세와 버전, 기록 경로, 역할 | 00.common §6.4 |
 | `.gitattributes` | 줄바꿈을 LF로 통일 | 00.common §6.8 |
-| `records/07.decision/` | 공식 결정 기록을 두는 곳 | 00.common §6.8 |
+| `records/02.assumptions/`, `records/03.evidence/`, `records/04.decision/` | 공식 기록(가정, 근거, 결정)을 두는 곳 | 00.common §6.8, 02·03·04 영역 명세 |
+| `docs/evidence/` | 근거 수집 문서 (ID 없음. 정리하면 `records/03.evidence/`로) | 03.evidence §3 |
 | `docs/` | 명세와 공식 기록이 아닌, 사람이 읽는 문서 (안내서, 설계 문서, 개발 완료 문서) | 00.common §6.8 |
 | `src/` | 소스 코드. 구성 요소별로 하위 폴더를 나눈다 (예: `src/frontend/`, `src/backend/`) | 00.common §6.8 |
-| `current-state.md` | 이 프로젝트에서 지금 유효한 규칙. 줄마다 근거 결정 ID를 붙인다 | 00.common §4, §11.5, 07.decision §8.7 |
+| `current-state.md` | 이 프로젝트에서 지금 유효한 규칙. 줄마다 근거 결정 ID를 붙인다 | 00.common §4, §11.5, 04.decision §8.7 |
 | `CLAUDE.md` | AI Agent가 작업 전에 읽을 것과 지킬 것 | 00.common §12.2 |
 | `.github/pull_request_template.md` | 반영 전에 사람이 확인할 체크리스트 | 00.common §12.1, §8.5 |
-| `templates/decision.md` | 결정 기록의 빈 양식 | 07.decision §6 |
+| `templates/decision.md` | 결정 기록의 빈 양식 | 04.decision §6 |
 
 `templates/decision.md`를 `records/` 밖에 두는 이유는, `records/` 안의 파일은 이름이 기록 ID와 같아야 하기 때문이다(00.common §7.5).
 
@@ -52,7 +53,7 @@ git submodule add https://github.com/schware/AI-Native-Development-Rules.git .fr
 ### 2. 따를 버전 고르기
 
 ```powershell
-git -C .framework checkout v0.5.3
+git -C .framework checkout v0.8.0
 ```
 
 ### 3. 템플릿 파일 복사
@@ -72,12 +73,12 @@ git add -A
 ```
 
 ```powershell
-git commit -m "Start project from AI Native Development Rules v0.5.3"
+git commit -m "Start project from AI Native Development Rules v0.8.0"
 ```
 
 ### 6. 첫 결정 기록
 
-`templates/decision.md`를 복사해 `records/07.decision/<PROJECT_ID>-D001.md`를 만들고 첫 결정을 기록한다. 결정이 `decided`가 되어 지금 유효한 규칙이 생기면 `current-state.md`에도 같은 Pull Request에서 추가한다.
+`templates/decision.md`를 복사해 `records/04.decision/<PROJECT_ID>-D001.md`를 만들고 첫 결정을 기록한다. 결정이 `decided`가 되어 지금 유효한 규칙이 생기면 `current-state.md`에도 같은 Pull Request에서 추가한다.
 
 ## 다른 PC나 새 worktree에서 열 때
 
@@ -97,7 +98,7 @@ git submodule update --init
 
 ## 프로젝트에만 적용하는 규칙을 정할 때
 
-1. 무엇을 왜 정하는지 결정 기록(`records/07.decision/`)으로 남긴다. AI Agent는 결정 후보까지만 작성하고, 결정은 사람이 한다.
+1. 무엇을 왜 정하는지 결정 기록(`records/04.decision/`)으로 남긴다. AI Agent는 결정 후보까지만 작성하고, 결정은 사람이 한다.
 2. 결정이 `decided`가 되면 `current-state.md`에 그 규칙을 결정 ID와 함께 적는다.
 3. 같은 커밋에 그 결정 ID를 `Record-Refs`로 적는다.
 

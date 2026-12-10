@@ -213,7 +213,7 @@ Charter는 고정하고, 나머지는 쌓아 갑니다. 지난 내용은 지우�
 | `docs/plan-baseline.md` | 시작할 때 | 고정 (Charter) |
 | `docs/plan.md` | 시작할 때 | Release마다 절이 하나씩 늘어납니다. 맨 위의 "Version Moon / 현재 Release / 현재 Issue"만 바뀝니다 |
 | `docs/journey.md` | 시작할 때 | Issue와 Release마다 Retrospective가 늘어납니다 |
-| `records/07.decision/` | 시작할 때 | 결정마다 파일이 늘어납니다. 이전 결정은 고치지 않습니다 |
+| `records/04.decision/` | 시작할 때 | 결정마다 파일이 늘어납니다. 이전 결정은 고치지 않습니다 |
 | `docs/backlog.md` | Backlog를 켤 때 | Release마다 채우고 비웁니다 |
 | `docs/risks.md` | Risk Register를 켤 때 | Risk가 늘어나고 닫힙니다 |
 | `docs/evidence/<결정 ID>/` | Spike 결과물이 생길 때 | 결정마다 폴더가 늘어납니다. 고치지 않습니다 |

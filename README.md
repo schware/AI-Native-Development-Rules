@@ -28,7 +28,7 @@ AI Agent과 작업하는 것이 제품을 찍어내는 것이 아닌 이후 작�
 
 ## 현재 버전
 
-`v0.5.3` (초안). `0.x` 버전은 실험과 초안 단계입니다(00.common §11.4).
+`v0.8.0` (초안). 영역을 다섯 개(01~05)로 정리했다. `0.x` 버전은 실험과 초안 단계입니다(00.common §11.4).
 
 ## 시작하기
 
@@ -51,8 +51,11 @@ AI ND     결정과 기록의 바닥 규칙            specification/
 |---|---|
 | [`specification/`](specification/) | 명세. 지금 따르는 기준입니다 |
 | [`specification/00.common/`](specification/00.common/) | 모든 영역에 공통인 규칙 |
-| [`specification/07.decision/`](specification/07.decision/) | 결정 기록 규칙 |
-| `specification/01~06, 08` | 아직 비어 있습니다. 필요해지면 작성합니다 |
+| [`specification/01.idea-space/`](specification/01.idea-space/) | Learning: 프로젝트 전의 생각 (초안) |
+| [`specification/02.assumptions/`](specification/02.assumptions/) | 확인하지 않고 진행하는 것 (초안) |
+| [`specification/03.evidence/`](specification/03.evidence/) | 실제로 확인한 결과 (초안) |
+| [`specification/04.decision/`](specification/04.decision/) | 결정 기록 규칙 |
+| [`specification/05.execution/`](specification/05.execution/) | Issue, Pull Request, Git으로 실행하기 (초안) |
 | [`project-starter/`](project-starter/) | 새 프로젝트를 시작할 때 복사하는 파일과 예시 |
 | [`docs/`](docs/) | 실제 프로젝트에 적용하며 모은 경험과 다음 버전 후보 |
 | [`docs/methodology/`](docs/methodology/) | 진행 방식 Sun, Moon과 이를 잇는 SunMoon (후보) |

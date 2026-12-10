@@ -102,7 +102,7 @@ AI가 쓰는 칸:
 | `docs/plan-baseline.md` | 잠기는 기준 계획 (헌장 등) |
 | `docs/plan.md` | 진행 상황. merge 뒤에만 고친다 |
 | `docs/journey.md` | 회고. 쌓아 간다 |
-| `records/07.decision/` | 결정마다 파일 하나. 쌓아 간다 |
+| `records/04.decision/` | 결정마다 파일 하나. 쌓아 간다 |
 | `current-state.md` | 지금 유효한 규칙 |
 
 ---

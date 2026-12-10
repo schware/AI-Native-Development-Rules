@@ -10,9 +10,11 @@
 
 1. `project.yaml`
 2. `.framework/specification/00.common/README.md`
-3. `.framework/specification/07.decision/README.md`
+3. `.framework/specification/04.decision/README.md`
 4. `current-state.md`
 5. 작업과 관련된 `records/`의 기록
+
+가정, 근거, Learning, 실행을 다룰 때는 해당 영역 명세를 함께 읽는다: `.framework/specification/02.assumptions/`, `03.evidence/`, `01.idea-space/`, `05.execution/`.
 
 ## 반드시 지킬 것
 

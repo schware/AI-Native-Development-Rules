@@ -4,7 +4,7 @@
 
 - 경로: `specification/00.common/README.md`
 - 상태: `draft`
-- 적용 대상: `01.idea-space`부터 `08.execution`까지의 영역 명세
+- 적용 대상: 영역 명세 `01.idea-space`, `02.assumptions`, `03.evidence`, `04.decision`, `05.execution`
 - 기본 작성 언어: 한국어
 - 구조화된 필드명과 값: 영어
 
@@ -13,7 +13,11 @@
 > 프로젝트가 이 명세의 Git 참조를 적용 대상으로 지정한 경우, 본문의 공식 규칙만 사람과 AI Agent의 실행 기준으로 사용한다.
 > `검토 중인 항목`은 공식 규칙으로 사용하지 않는다.
 >
-> 이 문서는 §11.3의 승격 절차를 거치기 전에 먼저 작성되었다. 현재 작성된 영역 명세는 `07.decision`뿐이므로, `0.x` 버전의 규칙은 둘 이상의 영역에서 검증되지 않은 공통 규칙 후보이다. 다른 영역 명세를 작성할 때 §2.3의 승격 기준을 다시 확인한다.
+> 이 문서는 §11.3의 승격 절차를 거치기 전에 먼저 작성되었다. 실제 프로젝트에서 쓰인 영역 명세는 `04.decision`이고, `01.idea-space`, `02.assumptions`, `03.evidence`, `05.execution`은 2026-12-11에 쓴 초안이다. 그래서 `0.x` 버전의 규칙은 둘 이상의 영역에서 검증되지 않은 공통 규칙 후보이다. 초안 영역을 실제로 쓰면서 §2.3의 승격 기준을 다시 확인한다.
+>
+> 2026-12-11 영역을 정리했다 (v0.8.0). 실제로 쓰인 적이 없는 문제 정의(problem-space), 기회(opportunity), 비전(vision) 영역을 빼고, 남은 영역의 번호를 01~05로 다시 매겼다. 문제 정의는 `01.idea-space`의 아이디어 카드와 Moon의 Charter가, 비전은 Charter와 Sun의 헌장이 맡는다.
+>
+> 예전 번호와의 대응: `03.assumptions` → `02.assumptions`, `04.evidence` → `03.evidence`, `07.decision` → `04.decision`, `08.execution` → `05.execution`. 기록 ID의 유형 코드(I, A, E, D)는 바뀌지 않는다. v0.8.0 이전 버전을 쓰던 프로젝트는 `project.yaml`의 `records` 매핑으로 기존 폴더(예: `records/07.decision`)를 그대로 쓸 수 있다.
 
 ---
 
@@ -33,14 +37,11 @@
 적용 영역은 다음과 같다.
 
 ```text
-01.idea-space
-02.problem-space
-03.assumptions
-04.evidence
-05.opportunity
-06.vision
-07.decision
-08.execution
+01.idea-space    Learning: 프로젝트 전의 생각을 키우고 정리한다
+02.assumptions   확인하지 않고 진행하는 것
+03.evidence      실제로 확인한 결과
+04.decision      사람이 정한 것과 그 이유
+05.execution     실제로 바꾼 것 (Issue, Pull Request, Git)
 ```
 
 이 명세는 프레임워크 저장소와, 프로젝트 설정에서 이 명세를 적용 대상으로 지정한 프로젝트의 사람 및 AI Agent에 적용한다.
@@ -268,6 +269,9 @@ Resolver
 
 Index, Report, Graph 및 목록
 → 파생 결과
+
+계획, 과정 기록, session 인계
+→ docs/plan.md, docs/journey.md, docs/handoff.md. 원본이 아니라 원본을 가리키는 문서다
 ```
 
 파생 결과와 SSoT가 다르면 SSoT를 따른다.
@@ -275,6 +279,13 @@ Index, Report, Graph 및 목록
 내용을 복사해야 한다면 복사본이 SSoT가 아님을 표시하고 원본 위치를 함께 기록한다.
 
 AI Agent는 다른 세션의 대화와 기억을 알 수 없다. 세션 사이의 맥락은 저장소 문서로만 넘긴다. 대화에서 정한 내용을 다른 세션의 AI Agent가 따르게 하려면 먼저 저장소 문서로 남긴다.
+
+session 인계 문서(`docs/handoff.md`)는 설명이 아니라 **가리키기**로 쓴다. 쓰는 session과 받는 session은 같은 글을 다르게 읽기 때문이다.
+
+- 적는 것: 기준 commit, 지금 위치(Issue 번호, 단계), 열려 있는 것(결정 대기 ID, 막힌 일, 확인하지 못한 것)
+- 다음에 할 일은 지시문으로 쓰지 않고 "사람이 정할 것"으로 쓴다. 지시문으로 쓰면 다음 session이 확인 없이 시작한다.
+- 작업 방식은 적지 않는다. 작업 방식의 원본은 프로젝트의 `CLAUDE.md`와 현재 규칙 문서이며, 인계 문서는 그곳을 가리킨다.
+- 받는 session은 인계 문서를 저장소와 대조한다. 다르면 그 차이를 보고하고, 어느 쪽이 맞는지는 사람이 정한다.
 
 ---
 
@@ -428,14 +439,14 @@ common_spec:
 
 area_specs:
   decision:
-    path: "specification/07.decision/README.md"
+    path: "specification/04.decision/README.md"
     git_ref: "<tag-or-commit>"
 
 repository:
   base_branch: main
 
 records:
-  decision: "records/07.decision"
+  decision: "records/04.decision"
 
 identifiers:
   person: "<person-id-rule>"
@@ -576,7 +587,7 @@ confirmed_at: "2026-10-22"
 - 확인한 사실에는 출처(자료의 위치 또는 확인한 사람)와 확인한 날짜를 붙인다.
 - 확인하지 않은 내용은 가정으로 표시한다.
 
-가정과 근거를 기록하는 형식은 `03.assumptions`와 `04.evidence`에서 정의한다.
+가정과 근거를 기록하는 형식은 `02.assumptions`와 `03.evidence`에서 정의한다.
 
 ### 6.8 저장 경로와 파일 형식
 
@@ -602,6 +613,8 @@ src/
 구체적인 하위 경로와 영역의 매핑은 프로젝트 설정(§6.4의 `records`)에서 명시한다.
 
 비밀값(키, 비밀번호, 토큰)과 실제 환경 설정은 저장소에 넣지 않는다.
+
+근거가 되는 보고서(검증 결과, 독립 AI 검토 보고서)는 `03.evidence`를 따른다.
 
 텍스트 파일은 UTF-8과 LF를 사용한다.
 
@@ -634,11 +647,8 @@ src/
 
 ```text
 idea-space     → I
-problem-space  → P
 assumptions    → A
 evidence       → E
-opportunity    → O
-vision         → V
 decision       → D
 ```
 
