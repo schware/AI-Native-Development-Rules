@@ -2,6 +2,15 @@
 
 AI Agent와 함께 개발할 때 **사람의 요청과 AI의 제안 그리고 사람의 결정 사이에 경계를 세우기 위한** 규칙을 만드는 공간입니다.
 
+## 처음이라면
+
+| 이런 분이라면 | 먼저 볼 문서 | 그다음 |
+|---|---|---|
+| 새 프로젝트를 시작하려는 분 | [`project-starter/START.md`](project-starter/START.md) | [`docs/methodology/sunmoon.md`](docs/methodology/sunmoon.md) "먼저 한 장으로" |
+| 이 방식으로 어떻게 일하는지 알고 싶은 분 | [`docs/methodology/sunmoon.md`](docs/methodology/sunmoon.md) "먼저 한 장으로" | [`version-sun.md`](docs/methodology/version-sun.md), [`version-moon.md`](docs/methodology/version-moon.md) |
+| 지금 규칙 원문을 찾는 분 | [`specification/README.md`](specification/README.md) | 필요한 영역 명세 (01~05) |
+| 이 규칙에 기여하려는 분 | [`docs/methodology/sunmoon.md`](docs/methodology/sunmoon.md) 부록 A (후보와 시험 방법) | [`docs/DECISION-LOG.md`](docs/DECISION-LOG.md), 정비 기록 [`docs/aind-review-2026-12.md`](docs/aind-review-2026-12.md) |
+
 ## 왜 만들었나
 
 AI Agent 과 함께 작업을 진행해야 하는 시대에 최소한의 규칙을 만들어야 하는 것에 대한 학습을 찾기 위한 작업이다. 
@@ -28,7 +37,7 @@ AI Agent과 작업하는 것이 제품을 찍어내는 것이 아닌 이후 작�
 
 ## 현재 버전
 
-`v0.5.3` (초안). `0.x` 버전은 실험과 초안 단계입니다(00.common §11.4).
+`v0.8.0` (초안). 영역을 다섯 개(01~05)로 정리했다. `0.x` 버전은 실험과 초안 단계입니다(00.common §11.4).
 
 ## 시작하기
 
@@ -51,8 +60,11 @@ AI ND     결정과 기록의 바닥 규칙            specification/
 |---|---|
 | [`specification/`](specification/) | 명세. 지금 따르는 기준입니다 |
 | [`specification/00.common/`](specification/00.common/) | 모든 영역에 공통인 규칙 |
-| [`specification/07.decision/`](specification/07.decision/) | 결정 기록 규칙 |
-| `specification/01~06, 08` | 아직 비어 있습니다. 필요해지면 작성합니다 |
+| [`specification/01.idea-space/`](specification/01.idea-space/) | Learning: 프로젝트 전의 생각 (초안) |
+| [`specification/02.assumptions/`](specification/02.assumptions/) | 확인하지 않고 진행하는 것 (초안) |
+| [`specification/03.evidence/`](specification/03.evidence/) | 실제로 확인한 결과 (초안) |
+| [`specification/04.decision/`](specification/04.decision/) | 결정 기록 규칙 |
+| [`specification/05.execution/`](specification/05.execution/) | Issue, Pull Request, Git으로 실행하기 (초안) |
 | [`project-starter/`](project-starter/) | 새 프로젝트를 시작할 때 복사하는 파일과 예시 |
 | [`docs/`](docs/) | 실제 프로젝트에 적용하며 모은 경험과 다음 버전 후보 |
 | [`docs/methodology/`](docs/methodology/) | 진행 방식 Sun, Moon과 이를 잇는 SunMoon (후보) |

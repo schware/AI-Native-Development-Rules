@@ -7,18 +7,29 @@ default_language: ko
 common_spec:                         # .framework submodule이 가리키는 저장소와 버전 (00.common §11.5)
   repository: "https://github.com/schware/AI-Native-Development-Rules"
   path: "specification/00.common/README.md"
-  git_ref: "v0.5.3"                  # submodule이 가리키는 Tag와 같게 유지
+  git_ref: "v0.8.0"                  # submodule이 가리키는 Tag와 같게 유지
 
 area_specs:
+  assumptions:
+    path: "specification/02.assumptions/README.md"
+    git_ref: "v0.8.0"
+  evidence:
+    path: "specification/03.evidence/README.md"
+    git_ref: "v0.8.0"
   decision:
-    path: "specification/07.decision/README.md"
-    git_ref: "v0.5.3"
+    path: "specification/04.decision/README.md"
+    git_ref: "v0.8.0"
+  execution:
+    path: "specification/05.execution/README.md"
+    git_ref: "v0.8.0"
 
 repository:
   base_branch: main
 
 records:
-  decision: "records/07.decision"
+  assumptions: "records/02.assumptions"
+  evidence: "records/03.evidence"
+  decision: "records/04.decision"
 
 identifiers:
   person: "github-username"

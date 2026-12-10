@@ -66,6 +66,8 @@ Charter는 고정합니다. 다음 경우에만 결정 기록을 남기고 고�
 
 ## 4. Issue
 
+> Issue 세 칸, 크기, branch, Pull Request의 공통 규칙은 `specification/05.execution`이 원본입니다. 이 절은 Moon에만 있는 것(Epic, Sub-issues, label, 진행 중 Issue 세기)을 다룹니다.
+
 ### 4.1 종류
 | 종류 | label | 쓰는 때 | 적는 것 |
 |---|---|---|---|
@@ -78,7 +80,7 @@ Charter는 고정합니다. 다음 경우에만 결정 기록을 남기고 고�
 막힌 Issue에는 종류와 상관없이 `blocked` label을 더합니다.
 
 ### 4.2 등록
-1. Epic Issue를 엽니다. 첫 Epic은 Charter를 잠글 때(3절), 그다음부터는 Release Planning에서 엽니다.
+1. Epic Issue를 엽니다. Issue 초안은 Agent가 쓸 수 있고, 등록은 사람이 합니다(`05.execution` §3.3). 첫 Epic은 Charter를 잠글 때(3절), 그다음부터는 Release Planning에서 엽니다.
 2. 이번 Release에서 할 Issue를 Epic Issue의 Sub-issues로 연결합니다. `gh`로 연결이 안 되면 웹에서 연결하거나, Epic Issue 본문에 자식 Issue 번호를 체크리스트로 적습니다.
 3. Sub-issues가 모두 닫히고 Release의 Retrospective를 마치면 Epic Issue를 닫습니다.
 
@@ -138,6 +140,8 @@ Watch는 **문제를 찾아 알리는 역할만** 합니다. 고치거나 판단
 
 ### 8.2 branch (GitHub Flow)
 
+> branch 이름, Pull Request 본문, merge 규칙은 `specification/05.execution` §5가 원본입니다.
+
 ```text
 main ─●──●──●──●──●──────●──●──●──●──●──→
       #11 #12 #13 #14 #15  #21 #22 #23 #24 #25
@@ -190,7 +194,7 @@ Add-on은 **문제가 생겼을 때 꺼내 쓰는 처리 절차**입니다. 늘 
 | Add-on | 하는 일 | 끄는 때 |
 |---|---|---|
 | Blocker | `blocked` label을 붙이고 무엇을, 누구를, 언제까지 기다리는지 적습니다. 그동안 다른 Issue를 하나 진행합니다(4.3). 진행할 Issue가 없으면 Release Planning을 엽니다. 개수 제한은 Stop Rule(12절)을 따릅니다 | 풀리면 label을 떼고 이어서 합니다 |
-| Spike | 확인할 질문, 끝나는 기준, timebox를 정한 Issue 하나로 만듭니다. 따로 branch에서 하고 merge하지 않습니다. 결과는 결정 기록으로 남깁니다. 근거가 되는 결과물(측정값, 설정 예)은 짧으면 결정 기록의 "근거와 참고자료"에 적고, 파일이면 `docs/evidence/<결정 ID>/`에 둡니다. `records/` 안에는 두지 않습니다. 기록 파일은 이름이 ID와 같아야 하기 때문입니다(00.common §7.5). 큰 원본(로그, 화면 캡처 여러 장)은 Learning 공간에 둡니다. 비밀값과 실제 주소는 저장소에 넣지 않습니다. 마치면 branch를 지웁니다 | timebox가 지나거나 답이 나오면 닫습니다 |
+| Spike | 확인할 질문, 끝나는 기준, timebox를 정한 Issue 하나로 만듭니다. 따로 branch에서 하고 merge하지 않습니다. 결과는 결정 기록으로 남깁니다. 근거가 되는 결과물(측정값, 설정 예)은 `03.evidence`를 따릅니다: 수집 문서 `docs/evidence/YYYY-MM-DD-<이름>.md`로 남기고, 결정이 그 결과를 쓰면 근거 기록(`records/03.evidence/`)으로 정리합니다. 큰 원본(로그, 화면 캡처 여러 장)은 Learning 공간(`01.idea-space`)에 둡니다. 비밀값과 실제 주소는 저장소에 넣지 않습니다. 마치면 branch를 지웁니다 | timebox가 지나거나 답이 나오면 닫습니다 |
 | Decision Candidate | AI가 결정 후보(`proposed`)를 씁니다. 찾아본 기존 결정과 바뀌는 것을 함께 적고, `decision-needed` label을 붙입니다. 결정이 나기 전에는 그 부분을 시작하지 않습니다 | 사람이 결정하면 끝납니다 |
 | Assumption List | AI가 5W2H 표를 만들고 칸마다 "요청", "가정", "빈칸"으로 표시합니다. 사람은 "가정"만 확인하고 "빈칸"은 직접 채웁니다. 확인한 표로 Scenario와 test를 만듭니다 | 표를 확인하면 끝납니다. 새 가정이 생기면 다시 켭니다 |
 | Release Planning | Decision Candidate와 Blocker부터 봅니다. Epic List에서 다음 Epic을 고르고 `docs/plan.md`에 적습니다. Epic Issue를 열고, Release Goal과 Acceptance Criteria를 정하고, 이번에 할 Issue를 고릅니다. 마지막으로 "이번 Release가 실패한다면 이유는?"을 묻습니다(Pre-mortem) | Release가 끝나면 끝납니다 |
@@ -213,10 +217,10 @@ Charter는 고정하고, 나머지는 쌓아 갑니다. 지난 내용은 지우�
 | `docs/plan-baseline.md` | 시작할 때 | 고정 (Charter) |
 | `docs/plan.md` | 시작할 때 | Release마다 절이 하나씩 늘어납니다. 맨 위의 "Version Moon / 현재 Release / 현재 Issue"만 바뀝니다 |
 | `docs/journey.md` | 시작할 때 | Issue와 Release마다 Retrospective가 늘어납니다 |
-| `records/07.decision/` | 시작할 때 | 결정마다 파일이 늘어납니다. 이전 결정은 고치지 않습니다 |
+| `records/04.decision/` | 시작할 때 | 결정마다 파일이 늘어납니다. 이전 결정은 고치지 않습니다 |
 | `docs/backlog.md` | Backlog를 켤 때 | Release마다 채우고 비웁니다 |
 | `docs/risks.md` | Risk Register를 켤 때 | Risk가 늘어나고 닫힙니다 |
-| `docs/evidence/<결정 ID>/` | Spike 결과물이 생길 때 | 결정마다 폴더가 늘어납니다. 고치지 않습니다 |
+| `docs/evidence/`, `records/03.evidence/` | Spike 결과물이 생길 때 | 수집 문서가 늘어나고, 결정이 쓰는 것은 근거 기록으로 정리합니다 (`03.evidence`) |
 
 ---
 
