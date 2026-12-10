@@ -8,7 +8,7 @@ sources:
   - docs/evidence/YYYY-MM-DD-<이름>.md
 decisions: []
 created_at: "YYYY-MM-DD"
-drafted_by: human
+drafted_by: <human|ai_agent|mixed>
 issues: []
 ---
 

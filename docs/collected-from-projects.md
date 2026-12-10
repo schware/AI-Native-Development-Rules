@@ -1,5 +1,7 @@
 # 프로젝트에서 모은 것
 
+> 이 문서는 v0.8.0 이전의 이력이다. 안의 영역 번호는 예전 번호다: 03.assumptions → `02.assumptions`, 04.evidence → `03.evidence`, 07.decision → `04.decision`, 08.execution → `05.execution` (2026-12-11).
+
 Rules를 실제 프로젝트(KEDP001, SOPS001)에 적용하면서 나온 개선 후보를 모은다.
 
 - 나온 그대로 적는다. 정리와 분석은 프로젝트가 완료된 뒤 하나로 묶을 때 한다(DEC-025).

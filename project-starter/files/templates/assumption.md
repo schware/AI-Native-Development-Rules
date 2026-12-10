@@ -7,7 +7,7 @@ how_to_check: ""
 decisions: []
 evidence: []
 created_at: "YYYY-MM-DD"
-drafted_by: human
+drafted_by: <human|ai_agent|mixed>
 issues: []
 ---
 

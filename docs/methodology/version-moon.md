@@ -80,7 +80,7 @@ Charter는 고정합니다. 다음 경우에만 결정 기록을 남기고 고�
 막힌 Issue에는 종류와 상관없이 `blocked` label을 더합니다.
 
 ### 4.2 등록
-1. Epic Issue를 엽니다. 첫 Epic은 Charter를 잠글 때(3절), 그다음부터는 Release Planning에서 엽니다.
+1. Epic Issue를 엽니다. Issue 초안은 Agent가 쓸 수 있고, 등록은 사람이 합니다(`05.execution` §3.3). 첫 Epic은 Charter를 잠글 때(3절), 그다음부터는 Release Planning에서 엽니다.
 2. 이번 Release에서 할 Issue를 Epic Issue의 Sub-issues로 연결합니다. `gh`로 연결이 안 되면 웹에서 연결하거나, Epic Issue 본문에 자식 Issue 번호를 체크리스트로 적습니다.
 3. Sub-issues가 모두 닫히고 Release의 Retrospective를 마치면 Epic Issue를 닫습니다.
 

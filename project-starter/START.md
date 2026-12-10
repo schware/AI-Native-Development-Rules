@@ -134,7 +134,7 @@ git submodule update --init
    ```
 
 4. `project.yaml`의 `git_ref`를 같은 버전으로 바꾼다.
-   - **v0.8.0으로 옮길 때:** 영역 번호가 바뀌었다(`07.decision` → `04.decision`). `area_specs.decision.path`를 `specification/04.decision/README.md`로 바꾼다. `records.decision`은 기존 폴더(`records/07.decision`)를 그대로 두어도 된다. 근거·가정 기록을 쓰기 시작하면 `area_specs`와 `records`에 `evidence`, `assumptions`를 더한다.
+   - **v0.8.0으로 옮길 때:** 영역 번호가 바뀌었다(`07.decision` → `04.decision`). `area_specs.decision.path`를 `specification/04.decision/README.md`로 바꾼다. `records.decision`은 기존 폴더(`records/07.decision`)를 그대로 두어도 된다. 프로젝트 `CLAUDE.md`의 "작업 전에 읽을 것"에 있는 `.framework/specification/07.decision/README.md`도 `04.decision`으로 바꾼다. 바꾸지 않으면 Agent가 읽을 파일이 없다. 근거·가정 기록을 쓰기 시작하면 `area_specs`와 `records`에 `evidence`, `assumptions`를 더한다.
 5. 바뀐 규칙이 기존 기록과 `current-state.md`에 영향을 주는지 확인한다.
 6. commit한다. 2단계의 결정 ID를 `Record-Refs`로 적는다.
 

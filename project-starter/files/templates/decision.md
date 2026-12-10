@@ -7,7 +7,7 @@ risk_level: low
 
 created_at: "YYYY-MM-DD"
 
-drafted_by: human
+drafted_by: <human|ai_agent|mixed>
 
 proposed_by: human
 decision_steward: PL

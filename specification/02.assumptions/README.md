@@ -87,6 +87,7 @@ issues: []
 | `decisions` | 선택 | 이 가정에 기대는 결정 ID |
 | `evidence` | 선택 | 확인했거나 뒤집은 근거 ID (03) |
 | `accepted_by`, `accepted_at` | `accepted`일 때 | 받아들이기로 한 사람과 날짜. 사람만 적는다 |
+| `checked_by`, `checked_at` | `verified`, `invalidated`일 때 | 확인 결과로 상태를 바꾼 사람과 날짜. 사람만 적는다 |
 
 ### 4.3 본문
 
@@ -156,9 +157,9 @@ accepted → invalidated
 
 | 원본 | 지금 | 바꿀 것 |
 |---|---|---|
-| `version-moon.md` §11 Assumption List | AI가 5W2H 표를 만들고 칸마다 "요청 / 가정 / 빈칸" 표시 | 이 명세의 "표시"에 해당한다고 가리킨다. 위험이 큰 가정은 기록으로 정리한다 |
+| `version-moon.md` §11 Assumption List | AI가 5W2H 표를 만들고 칸마다 "요청 / 가정 / 빈칸" 표시 | 이 명세의 "표시"에 해당한다고 가리킨다. 위험이 큰 가정은 기록으로 정리한다 (아직 Moon을 고치지 않음) |
 | 프로젝트의 확인 목록 (`verification-todo.md`, `TODO.md`) | 이름과 형식이 프로젝트마다 다르다 | "확인 목록"으로 부르고, 기록으로 정리할 기준(3.2)을 따른다 |
-| project-starter | 없음 | `records/02.assumptions/`를 함께 만든다 |
+| project-starter | `records/02.assumptions/`와 양식 `templates/assumption.md`를 더했다 (v0.8.0) | — |
 
 ---
 

@@ -24,7 +24,7 @@
   - 단계로는 SunMoon의 첫 단계다: Learning → Sun → 관문 → Moon → 출시 뒤.
   - 공간으로는 프로젝트 저장소 밖의 **Learning 저장소**다.
 - **Learning에 두는 것:** 아이디어, 공부한 자료, 날짜별 정리, 읽기만 하는 외부 원본, 아이디어 카드. Learning에서 정한 것은 카드 안에 "사람이 정한 것"으로 적는다 (공식 결정 아님).
-- **Learning에 두지 않는 것:** 공식 결정(→ 프로젝트의 07), 비밀값과 실제 환경 설정(→ 어디에도 두지 않는다, 00.common §6.8).
+- **Learning에 두지 않는 것:** 공식 결정(→ 프로젝트의 `04.decision`), 비밀값과 실제 환경 설정(→ 어디에도 두지 않는다, 00.common §6.8).
 
 ---
 
@@ -43,9 +43,9 @@
 | 공개 범위 | Learning 저장소는 private이다. 공개 저장소와 한 저장소에 함께 두지 않는다 |
 | session | 두 개. 각자 자기 저장소만 고치고, 상대 저장소는 **읽기만** 한다 |
 | 옮기기 | Learning에서 프로젝트로 옮기는 것은 **사람**이 관문에서 한다 |
-| GitHub | Project 보드 하나에 두 저장소의 Issue를 함께 건다 |
+| GitHub (예) | Project 보드 하나에 두 저장소의 Issue를 함께 건다. 함께 보는 방법은 프로젝트마다 고를 수 있다 |
 | 가리키기 | 공개 문서는 Learning을 저장소 이름으로만 가리킨다. 링크는 다른 사람에게 404가 된다 |
-| 설정 | Learning 저장소도 AI ND 프로젝트처럼 `project.yaml`을 두고, Rules를 `.framework` submodule로 연결한다. `project_id`가 아이디어 카드 ID의 앞부분(`learning_id`)이 된다. Learning session은 `.framework` 안의 Rules를 같은 공간에서 **읽기만** 한다 |
+| 설정 | Learning 저장소도 AI ND 프로젝트처럼 `project.yaml`을 두고, Rules를 `.framework` submodule로 연결한다. `project_id`가 아이디어 카드 ID의 앞부분(`learning_id`)이 된다. Learning session은 `.framework` 안의 Rules를 같은 공간에서 **읽기만** 한다. Learning 저장소에 AI ND 규칙을 어디까지 적용하는지는 검토 중이다 (§11 8번) |
 
 ### 3.2 안에 두는 것
 
@@ -144,7 +144,13 @@ issues: []
 | `promoted` | 프로젝트로 가기로 했다. `project`에 ID를 적는다 |
 | `dropped` | 버리기로 했다. 이유를 본문 끝에 적는다 |
 
-- `promoted`, `held`, `dropped`로 바꾸는 것은 **사람**이 한다.
+```text
+open → growing, held, promoted, dropped
+growing → held, promoted, dropped
+held → growing, promoted, dropped
+```
+
+- `growing`, `held`, `promoted`, `dropped`로 바꾸는 것은 모두 **사람**이 한다. 카드를 만드는 것(`open`)만 Agent도 할 수 있다.
 - 카드는 지우지 않는다. 버린 카드도 왜 버렸는지가 다음 생각의 근거가 된다.
 
 ---
@@ -186,7 +192,7 @@ issues: []
 |---|---|---|
 | 모으기, 묶기, 카드 초안 쓰기 | 한다 | 한다 |
 | 카드 만들기 (`open`, ID 부여) | 한다 | 한다 |
-| 카드 상태를 `promoted`, `held`, `dropped`로 바꾸기 | **하지 않는다** | 한다 |
+| 카드 상태를 `growing`, `held`, `promoted`, `dropped`로 바꾸기 | **하지 않는다** | 한다 |
 | 프로젝트 저장소 고치기 (Learning session에서) | **하지 않는다** (읽기만) | 관문에서 한다 |
 | Learning에 비밀값, 실제 주소 적기 | **하지 않는다** | 하지 않는다 |
 
@@ -214,3 +220,4 @@ issues: []
 5. **Learning이 끝나는 정식 조건.**
 6. **문서 머리말:** 모든 Learning 문서에 머리말을 둘지.
 7. **생각을 모으는 원본:** Learning 저장소(GitHub, private)와, 생각을 보관하고 공개하는 앱(TKIK001, 서버 폴더와 서버 안의 Git)의 관계. 앱이 원본인가, 원본을 읽고 보여 주는 도구인가.
+8. **Learning 저장소에 적용하는 규칙의 범위:** SunMoon §5.1은 "Learning에는 프로젝트 규칙을 걸지 않는다"고 했다. Learning 저장소에 `.framework`를 둘 때 무엇을 적용할지 정해야 한다. 안: 기록 형식(카드 ID, 공통 필드), 사람과 Agent의 권한, 비밀값 규칙만 적용하고, 모든 변경 Pull Request(05.execution §5)와 "결정 전에는 시작하지 않는다"(00.common §5.4)는 적용하지 않는다.

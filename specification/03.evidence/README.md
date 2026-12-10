@@ -183,10 +183,10 @@ confirmed → withdrawn
 
 | 원본 | 지금 | 바꿀 것 |
 |---|---|---|
-| 00.common §6.8, §10 | 보존할 보고서는 `reports/` | 근거가 되는 보고서는 이 명세를 따른다. `reports/`를 남길지는 따로 정한다 |
-| `version-moon.md` §11 Spike | 결과물은 `docs/evidence/<결정 ID>/` | 수집 문서 `docs/evidence/YYYY-MM-DD-<이름>.md`로 두고, 결정이 쓰면 근거 기록으로 정리한다 |
+| 00.common §6.8, §10 | 근거가 되는 보고서는 이 명세를, 원본을 모아 보여 주는 파생 보고서는 `reports/`를 따른다 (v0.8.0) | — |
+| `version-moon.md` §11 Spike | 이 명세를 따르게 바꿨다 (v0.8.0) | — |
 | methodology README §3.2 PR 보고 | 근거는 실제 파일과 실행한 test 결과 | 근거 기록이 있으면 ID로 가리킨다 |
-| project-starter | `records/04.decision/`만 있다 | `records/03.evidence/`와 `docs/evidence/`를 함께 만든다 |
+| project-starter | `records/03.evidence/`, `docs/evidence/`, 양식 `templates/evidence.md`를 더했다 (v0.8.0) | — |
 
 ---
 
