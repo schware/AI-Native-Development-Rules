@@ -221,3 +221,4 @@ held → growing, promoted, dropped
 6. **문서 머리말:** 모든 Learning 문서에 머리말을 둘지.
 7. **생각을 모으는 원본:** Learning 저장소(GitHub, private)와, 생각을 보관하고 공개하는 앱(TKIK001, 서버 폴더와 서버 안의 Git)의 관계. 앱이 원본인가, 원본을 읽고 보여 주는 도구인가.
 8. **Learning 저장소에 적용하는 규칙의 범위:** SunMoon §5.1은 "Learning에는 프로젝트 규칙을 걸지 않는다"고 했다. Learning 저장소에 `.framework`를 둘 때 무엇을 적용할지 정해야 한다. 안: 기록 형식(카드 ID, 공통 필드), 사람과 Agent의 권한, 비밀값 규칙만 적용하고, 모든 변경 Pull Request(05.execution §5)와 "결정 전에는 시작하지 않는다"(00.common §5.4)는 적용하지 않는다.
+9. **Learning 저장소를 시작하는 절차:** project-starter는 일반 프로젝트용이다. Learning 저장소를 처음 만들 때 쓸 절차나 빈 틀(`project.yaml`, 카드 양식)이 따로 필요한지 정한다.

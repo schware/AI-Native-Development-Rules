@@ -29,7 +29,7 @@ AI-Native-Development-Rules (규칙은 여기서만 고친다)
 | `CLAUDE.md` | AI Agent가 작업 전에 읽을 것과 지킬 것 | 00.common §12.2 |
 | `.github/pull_request_template.md` | 반영 전에 사람이 확인할 체크리스트 | 00.common §12.1, §8.5 |
 | `.github/ISSUE_TEMPLATE/work.md` | Issue 양식 (할 일, 끝났다는 기준, 하지 말 것) | 05.execution §3 |
-| `docs/plan.md`, `docs/journey.md` | 계획과 과정 기록의 빈 틀 | 00.common §4 |
+| `docs/plan.md`, `docs/journey.md`, `docs/handoff.md` | 계획, 과정 기록, session 인계 문서의 빈 틀 | 00.common §4 |
 | `templates/decision.md` | 결정 기록의 빈 양식 | 04.decision §6 |
 | `templates/evidence.md`, `templates/assumption.md` | 근거 기록, 가정 기록의 빈 양식 | 03.evidence §4, 02.assumptions §4 |
 
@@ -75,9 +75,11 @@ cp -r .framework/project-starter/files/. .
 
 ### 4. 빈칸 채우기
 
-`project.yaml`의 `<PROJECT_ID>`, `<PROJECT_NAME>`, `<PERSON_ID>`를 채운다. `templates/`의 양식 세 개와 `docs/plan.md`, `docs/journey.md`의 `<PROJECT_ID>`도 같은 값으로 바꾼다. `git_ref`가 2단계에서 고른 버전과 같은지 확인한다.
+`project.yaml`의 `<PROJECT_ID>`, `<PROJECT_NAME>`, `<PERSON_ID>`를 채운다. `templates/`의 양식 세 개와 `docs/plan.md`, `docs/journey.md`, `docs/handoff.md`의 `<PROJECT_ID>`도 같은 값으로 바꾼다. `git_ref`가 2단계에서 고른 버전과 같은지 확인한다.
 
 ### 5. 첫 commit
+
+저장소를 처음 만드는 이 commit만 `main`에 바로 올린다. Pull Request를 보낼 `main`이 아직 없기 때문이다. 이 뒤의 변경은 모두 branch를 만들고 Pull Request로 올린다 (`05.execution` §5).
 
 ```powershell
 git add -A

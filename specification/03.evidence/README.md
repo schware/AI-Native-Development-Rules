@@ -162,6 +162,7 @@ confirmed → withdrawn
 | 근거 기록 만들기 (`proposed`, ID 부여) | 한다 | 한다 |
 | `confirmed`로 바꾸기, `confirmed_by` 적기 | **하지 않는다** | 한다 |
 | `withdrawn`으로 바꾸기 | **하지 않는다** (틀렸다고 보면 보고한다) | 한다 |
+| `superseded`로 바꾸기 (새 근거로 대체) | **하지 않는다** (새 근거 기록을 `replaces`와 함께 만들고 보고한다) | 한다 |
 | 실행하지 않은 결과를 근거로 적기 | **하지 않는다** | 하지 않는다 |
 
 - 독립 AI 검토 보고서는 검토한 session이 쓰고, 검토 대상을 만든 session과 다른 session이어야 한다 (00.common §12.3). 검토 session은 대상을 고치지 않는다. 보고서 머리에 두 session이 다르다는 것을 적는다.

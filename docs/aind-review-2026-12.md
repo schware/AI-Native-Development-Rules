@@ -73,7 +73,21 @@ F-1에서 배운 것: 이름을 바꿀 때 **이름이 붙은 곳만 찾으면 �
 | W-9 | `docs/aind-entry-and-learning.md`의 로컬 경로를 뺐다. 비공개 프로젝트 이름은 Sun&Moon이 정한다 |
 | S-1~S-8 | 모두 반영. S-2는 `idea_space` 키를 starter에서 뺐다. S-3은 양식의 `drafted_by`를 빈칸(`<human|ai_agent|mixed>`)으로. S-4는 `checked_by`, `checked_at`을 더했다 |
 
-**남은 것 (Sun&Moon이 정할 것):** B-1·W-8 미확인 draft 두 가지, W-6 Learning 규칙 범위, W-9 비공개 프로젝트 이름, 그리고 자체 검토의 W-8(TKIK001 역할), W-10, W-11.
+**B-1·W-8 처리 (Sun&Moon, 2026-12-11):** 인계 문서 규칙은 확인했다(DEC-034). project-starter에 `docs/handoff.md` 빈 틀도 넣었다. Issue 크기 규칙은 "작업하다 보면 크기가 보인다"며 다음 달 정비로 미뤘다. 본문에서 빼고 `05.execution` §11 1번 검토 항목으로 옮겼다.
+
+**남은 것 (Sun&Moon이 정할 것, merge를 막지 않음):** W-6 Learning 규칙 범위, W-9 비공개 프로젝트 이름, 그리고 자체 검토의 W-8(TKIK001 역할), W-10, W-11.
+
+---
+
+## 0.3 두 번째 독립 AI 검토와 반영
+
+보고서: `docs/evidence/2026-12-11-pr2-independent-review-2.md` (Blocking 2 / Warning 5 / Suggestion 1, 대상 `b2f9243`)
+
+- DEC-027~033에 Sun&Moon의 확인 표시를 남겼다.
+- 새 저장소의 첫 commit만 Pull Request 예외로 정했다 (Sun&Moon 확인).
+- 03.evidence `superseded`도 사람만 바꾼다. methodology README §5가 01.idea-space를 가리킨다.
+- 첫 번째 검토에서 고친 것(`growing`, 01의 "07", 로컬 경로)은 두 번째 검토가 본 commit 뒤에 들어갔다.
+- **merge 순서:** PR #2 merge → `main`에 tag `v0.8.0` → 다음 새 프로젝트에서 v0.8.0으로 시작해 본다 (Sun&Moon, 2026-12-11).
 
 ---
 
